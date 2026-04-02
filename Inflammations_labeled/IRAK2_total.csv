@@ -1,0 +1,3 @@
+,Molecule ChEMBL ID,Smiles,Class,molecule_chembl_id
+0,,c1nc(N[C@H]2CC[C@H](N3CCOCC3)CC2)c2c(C3CCOCC3)c[nH]c2n1,1.0,CHEMBL4064608
+1,,CC(C)(C)c1cc(NC(=O)Nc2ccc(-c3cn4c(n3)sc3cc(OCCN5CCOCC5)ccc34)cc2)no1,0.0,CHEMBL576982
